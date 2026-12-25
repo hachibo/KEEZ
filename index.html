@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ru" class="intro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111114">
+  <title>𝙠𝙚𝙚𝙯 — Портфолио</title>
+  <meta name="description" content="Личное портфолио keez. Telegram — @yukeez, ВКонтакте — @exe.keez.">
+  <link rel="icon" href="assets/keez.jpg">
+  <link rel="preload" href="assets/Manrope.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="plane" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M2.1 10.7C8.4 8 12.6 6.2 14.7 5.3c5.9-2.5 7.1-2.9 7.9-2.4.5.4.4 1.1.3 1.9-.5 3.8-1.9 12-2.6 15.4-.3 1.5-1.1 1.9-2.4 1.2-1.7-1-4-2.7-6.1-4.1-1.2-.8-1.7-1.3-.5-2.5 1-1 5.6-5.3 6.2-6 .4-.5.2-.9-.4-.5-.8.5-5.9 3.9-8.5 5.7-.7.4-1.4.5-2.3.2l-4.2-1.3c-1.9-.6-1.8-1.4 0-2.2Z"/>
+    </symbol>
+    <symbol id="vk" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M.6 5.2H4.4c.2 5 2.4 8.6 4.7 9.5V5.2h3.6v5.5c2.4-.2 4.9-2.8 5.7-5.5h3.7c-.6 3.3-3.1 5.9-5 7 1.9.9 4.8 3.2 6 6.9H19c-1-2.6-3.3-4.7-6.3-5v5h-.4C4.8 19.1.6 14 .6 5.2Z"/>
+    </symbol>
+    <symbol id="out" viewBox="0 0 24 24">
+      <path d="M5 19 19 5M6 5h13v13" stroke="currentColor" stroke-width="1.8" fill="none"/>
+    </symbol>
+  </svg>
+  <div class="scene" aria-hidden="true">
+    <div class="forest">
+      <video muted playsinline loop preload="auto" poster="assets/forest.jpg" src="assets/forest.mp4"></video>
+    </div>
+    <div class="shade"></div>
+    <div class="drift"></div>
+  </div>
+  <header>
+    <a class="wordmark" href="#home" aria-label="keez">keez</a>
+    <nav id="navigation" aria-label="Основное меню">
+      <a href="#home" aria-current="page">Главная</a>
+      <button data-panel="about">Обо мне</button>
+      <button data-panel="projects">Проекты</button>
+      <button data-panel="services">Услуги</button>
+      <button data-panel="reviews">Отзывы</button>
+    </nav>
+    <a class="contact glass" href="https://t.me/yukeez" target="_blank" rel="noopener noreferrer">
+      Связаться <svg aria-hidden="true"><use href="#out"/></svg>
+    </a>
+    <button class="menu" aria-label="Меню" aria-controls="navigation" aria-expanded="false"></button>
+  </header>
+  <main id="home" aria-label="Портфолио keez" tabindex="-1">
+    <div class="portrait">
+      <div class="tilt">
+        <div class="orbit"></div>
+        <img src="assets/keez.jpg" alt="Аватарка keez" draggable="false">
+        <div class="orbit near"></div>
+        <i class="spark"></i><i class="spark second"></i>
+      </div>
+    </div>
+    <div class="label" lang="en">Portfolio</div>
+    <h1 class="wordmark" aria-label="𝙠𝙚𝙚𝙯"><span>k</span><span>e</span><span>e</span><span>z</span></h1>
+    <div class="actions">
+      <button class="enter glass" lang="en">
+        Click to enter
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 12h19m-8-8 8 8-8 8"/></svg>
+      </button>
+      <div class="socials">
+        <a class="glass" href="https://t.me/yukeez" target="_blank" rel="noopener noreferrer" aria-label="Написать @yukeez в Telegram">
+          <svg aria-hidden="true"><use href="#plane"/></svg>
+          @yukeez
+          <svg aria-hidden="true"><use href="#out"/></svg>
+        </a>
+        <a class="glass" href="https://vk.com/exe.keez" target="_blank" rel="noopener noreferrer" aria-label="Открыть @exe.keez во ВКонтакте">
+          <svg aria-hidden="true"><use href="#vk"/></svg>
+          @exe.keez
+          <svg aria-hidden="true"><use href="#out"/></svg>
+        </a>
+      </div>
+    </div>
+  </main>
+  <button class="motion glass" aria-label="Остановить анимацию" title="Остановить анимацию">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path class="pause" d="M6 4h4v16H6zm8 0h4v16h-4z"/>
+      <path class="play" d="M6 3 21 12 6 21z"/>
+    </svg>
+  </button>
+  <dialog aria-labelledby="heading">
+    <button class="close" aria-label="Закрыть" autofocus>×</button>
+    <img src="assets/keez.jpg" alt="">
+    <h2 id="heading"></h2>
+    <p></p>
+  </dialog>
+</body>
+</html>
